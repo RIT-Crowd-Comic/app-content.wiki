@@ -26,5 +26,7 @@ export interface Branch{
 
 ## Branch
 **panel** correlates with the panel that the branch hook was added to
+
 **x** & **y** are the values of the branch hook button on the panel
+
 **child_branch_uuid** is a generated uuid that will be used for the child panel set to point towards it
