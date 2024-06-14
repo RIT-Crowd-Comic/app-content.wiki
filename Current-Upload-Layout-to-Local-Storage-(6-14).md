@@ -17,11 +17,14 @@ export interface Branch{
 
 ### Variables
 **current-panel-set** holds a string that is the uuid pointing towards this direct panel set. This uuid is what is used as the 'key' which is stored into local storage. 
+
 **parent-branch_uuid** holds a string of the uuid pointing towards the previous panel set that this panel set is branching off of
+
 **image_paths** holds an array of strings that hold the file data of the chosen images for the panels
+
 **branches** contains an array of branch interfaces which hold the following values: panel, x, y, child_branch_uuid
 
-Branch
+## Branch
 **panel** correlates with the panel that the branch hook was added to
 **x** & **y** are the values of the branch hook button on the panel
 **child_branch_uuid** is a generated uuid that will be used for the child panel set to point towards it
