@@ -3,17 +3,29 @@
 This data is uploaded to local storage in this format to upload all of the data created in the publishing page.
 
 export interface PanelSet{
+
     current_panel_set_uuid: string,
+
     parent_branch_uuid:string,
+
     image_paths: string[],
+
     branches: Branch[]
+
 }
+
 export interface Branch{
+
     panel: number,
+
     x: number,
+
     y: number,
+
     child_branch_uuid: string
+
 }
+
 
 ### Variables
 **current-panel-set** holds a string that is the uuid pointing towards this direct panel set. This uuid is what is used as the 'key' which is stored into local storage. 
