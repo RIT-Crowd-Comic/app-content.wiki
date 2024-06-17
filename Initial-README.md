@@ -48,5 +48,5 @@ To learn more about React, Next.js and/or Bootstrap, take a look at the followin
 - [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
 - [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 - [Bootstrap Documentation](https://getbootstrap.com/docs) - learn about Bootstrap features
-- [https://www.youtube.com/watch?v=SqcY0GlETPk&t=3267s]
-- [https://www.youtube.com/watch?v=ZVnjOPwW4ZA&t=1070s]
+- [React Tutorial for Beginners](https://www.youtube.com/watch?v=SqcY0GlETPk&t=3267s) - Introductory video tutorial for React 
+- [Next.js Tutorial for Beginners](https://www.youtube.com/watch?v=ZVnjOPwW4ZA&t=1070s) - Introductory video tutorial for Next.js
