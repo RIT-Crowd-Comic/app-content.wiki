@@ -23,4 +23,4 @@ The user can click on the Add branch hook button which will set 'adding' to true
 ### Removing a Branch
 Clicking on the Remove Branch button will undo the most recent branch addition and subtract 'branCount' by one.
 ### Publishing
-Once the user has selected three branch hooks, they can then click the publish button and push all of the branch hook and panel set data to local storage. In the format shown in 
+Once the user has selected three branch hooks, they can then click the publish button and push all of the branch hook and panel set data to local storage. In the format shown in the [upload layout](https://github.com/RIT-Crowd-Comic/app-content/wiki/Current-Upload-Layout-to-Local-Storage-(6-14)) page.
