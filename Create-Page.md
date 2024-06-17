@@ -11,10 +11,10 @@ ImagePreview components take in 1 property: ```panelNum```.  This acts as an ID 
 ![image](https://github.com/RIT-Crowd-Comic/app-content/assets/70039522/be4b45b0-a363-4187-b874-42e61f3bd6c9)
 
 ### HTML Elements
-- #imagePreview: previews the image uploaded by the user to the image dropbox.  If no input as been received, it displays a default image
-- #imageDropbox: an input element for the user to upload their image.  It is restricted to only accept input of image types
+- ```#imagePreview```: previews the image uploaded by the user to the image dropbox.  If no input as been received, it displays a default image
+- ```#imageDropbox```: an input element for the user to upload their image.  It is restricted to only accept input of image types
 
 ### Functionality
-- #imageDropbox.onChange(): read in the user uploaded file.  If it is a valid file, read in the data, save it to localStorage, and change #imagePreview to display the new image.  If not, set #imagePreview to display the default image
+- ```#imageDropbox.onChange()```: read in the user uploaded file.  If it is a valid file, read in the data, save it to localStorage, and change ```#imagePreview``` to display the new image.  If not, set ```#imagePreview``` to display the default image
 
 
