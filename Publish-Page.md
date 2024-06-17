@@ -1,4 +1,5 @@
 # Publish Page
+   > As of 6/17
 ## Layout
 ![image](https://github.com/RIT-Crowd-Comic/app-content/assets/89788775/b2ad6b39-f1c2-4054-8aa7-3ecba58c4504)
 ## Page Overview
