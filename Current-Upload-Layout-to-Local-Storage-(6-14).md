@@ -36,7 +36,7 @@ This data is uploaded to local storage in this format to upload all of the data 
 
 ```branches``` contains an array of branch interfaces which hold the following values: panel, x, y, child_branch_uuid
 
-## Branch
+### Branch
 ```panel``` correlates with the panel that the branch hook was added to
 
 ```x``` & ```y``` are the values of the branch hook button on the panel
