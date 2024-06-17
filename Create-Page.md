@@ -8,6 +8,7 @@ The page currently utilizes 3 ```ImagePreview``` components to allow users to su
 ### Props 
 ImagePreview components take in 1 property: ```panelNum```.  This acts as an ID for saving to localStorage
 - Ex: Sending in a prop value of 1 will save the image to localStorage as 'image-1'
+![image](https://github.com/RIT-Crowd-Comic/app-content/assets/70039522/be4b45b0-a363-4187-b874-42e61f3bd6c9)
 
 ### HTML Elements
 - #imagePreview: previews the image uploaded by the user to the image dropbox.  If no input as been received, it displays a default image
