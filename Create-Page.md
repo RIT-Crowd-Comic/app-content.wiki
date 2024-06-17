@@ -3,7 +3,7 @@
 The page currently utilizes 3 ```ImagePreview``` components to allow users to submit 3, premade panels
 
 ## The ImagePreview Component
-![image](https://github.com/RIT-Crowd-Comic/app-content/assets/70039522/a0bd5ebc-fd44-436d-8207-690953cfd729)
+![image](https://github.com/RIT-Crowd-Comic/app-content/assets/70039522/232d0dbc-75bf-42d6-aff2-0c7a17febf6c)
 
 ### Props 
 ImagePreview components take in 1 property: ```panelNum```.  This acts as an ID for saving to localStorage
