@@ -15,7 +15,7 @@ The purpose of the publish page is for user to get one more overview of the pane
 - Label that tracks total amount of branch hooks
 - Publish button
 
-## Funcitonality
+## Functionality
 ### On load
 On load the img elements in the carousel will be populated with the uploaded images from the create page. 
 ### Adding a Branch
@@ -24,3 +24,9 @@ The user can click on the Add branch hook button which will set 'adding' to true
 Clicking on the Remove Branch button will undo the most recent branch addition and subtract 'branCount' by one.
 ### Publishing
 Once the user has selected three branch hooks, they can then click the publish button and push all of the branch hook and panel set data to local storage. In the format shown in the [upload layout](https://github.com/RIT-Crowd-Comic/app-content/wiki/Current-Upload-Layout-to-Local-Storage-(6-14)) page.
+
+## Important Fields/Props
+- 'branCount' keeps track of how many branches are currently placed and ready to be published
+- 'adding' is the bool that controls when the user is intentionally adding so if the click on the panel it won't add a branch unless they actually want it to
+- 'ps' refers to the panel set which will have its information filled while the user interacts with the publish page.
+- 'startPs' is the template panel set that the user will start with and then it will eventually change depending on user interaction
